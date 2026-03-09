@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Smart Appointment Booking</string>
+    <string name="welcome_splash">Welcome to the Appointment Booking App</string>
+    <string name="welcome_main">Welcome to Smart Appointment Booking</string>
+    <string name="app_description">Easily schedule your appointments with our specialist doctors. Select your preferred time and date in just a few clicks.</string>
+    <string name="book_appointment">Book Appointment</string>
+
+    <string name="full_name_hint">Full Name</string>
+    <string name="phone_number_hint">Phone Number</string>
+    <string name="email_address_hint">Email Address</string>
+    <string name="appointment_type_label">Appointment Type</string>
+    <string name="select_date">Select Date</string>
+    <string name="select_time">Select Time</string>
+    <string name="gender_label">Gender</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="accept_terms">Accept Terms and Conditions</string>
+    <string name="confirm_booking">Confirm Booking</string>
+
+    <string-array name="appointment_types">
+        <item>Doctor Consultation</item>
+        <item>Dentist Appointment</item>
+        <item>Eye Specialist</item>
+        <item>Skin Specialist</item>
+        <item>General Checkup</item>
+    </string-array>
+
+    <string name="booking_confirmation_title">Booking Confirmation</string>
+    <string name="conf_name">Full Name: %1$s</string>
+    <string name="conf_phone">Phone: %1$s</string>
+    <string name="conf_email">Email: %1$s</string>
+    <string name="conf_type">Type: %1$s</string>
+    <string name="conf_date">Date: %1$s</string>
+    <string name="conf_time">Time: %1$s</string>
+    <string name="conf_gender">Gender: %1$s</string>
+    <string name="back_to_home">Back to Home</string>
+
+    <string name="err_name_empty">Name must not be empty</string>
+    <string name="err_phone_empty">Phone number must not be empty</string>
+    <string name="err_email_empty">Email must not be empty</string>
+    <string name="err_date_empty">Please select a date</string>
+    <string name="err_time_empty">Please select a time</string>
+    <string name="err_gender_empty">Please select gender</string>
+    <string name="err_terms_not_accepted">Terms and Conditions checkbox must be checked</string>
+</resources>
